@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden; 
+    background-color: #f8f9fa;
+}
+
+
+.left-panel {
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.right-panel {
+    background-color: #f8f9fa;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    transition-delay: 0.2s; 
+}
+
+
+body.loaded .left-panel,
+body.loaded .right-panel {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.login-box {
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    border: 1px #ccc solid;
+    border-radius: 12px;
+}
+
+
+.asset-placeholder {
+    text-align: center;
+    padding: 4rem;
+    border-radius: 1rem;
+    width: 60%;
+    color: #adb5bd;
+}
+
+
+.login-card {
+    text-decoration: none;
+    border: 1px solid #e0e0e0;
+    border-radius: 0.75rem;
+    
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+    border-color: var(--bs-primary); 
+}
+
+.login-card .icon-lg {
+    font-size: 2.5rem;
+}
+
+.login-card h5 {
+    font-weight: 600;
+}
+
+.login-card p {
+    font-size: 0.9rem;
+}

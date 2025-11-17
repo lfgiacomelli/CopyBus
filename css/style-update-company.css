@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bs-primary: #007bff; 
+    --bs-light-blue: #f2f7ff; /* Cor de fundo suave para contraste */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9; /* Fundo geral do Body */
+    min-height: 100vh;
+}
+
+/* --- Transição de Conteúdo (Padrão) --- */
+.main-content {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+body.loaded .main-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Navbar (Padrão) --- */
+.navbar {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* --- ESTILO FLUIDO DO FORMULÁRIO (Substituindo o Card) --- */
+.form-wrapper-fluid {
+    /* Fundo levemente branco/claro para agrupar visualmente o formulário sem parecer um card */
+    background-color: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); /* Sombra bem sutil */
+    border: 1px solid #e9efff;
+}
+
+/* Estilização dos inputs para maior profissionalismo */
+.custom-input {
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    border: 1px solid #ced4da;
+}
+
+.custom-input:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.15);
+}
+
+/* --- Estilo da Coluna do Asset (Direita) --- */
+.asset-image-container {
+    /* Fundo claro para o asset */
+    background-color: var(--bs-light-blue);
+    border-radius: 1rem;
+    /* Ajuste para centralizar o logo CopyBus */
+    height: 100%; 
+    min-height: 350px; /* Garante altura mínima em telas maiores */
+}
+
+.asset-image-container img {
+    max-width: 80%;
+    height: auto;
+    opacity: 0.9;
+    /* Adicionando um movimento sutil */
+    transition: transform 0.5s ease;
+}
+
+.asset-image-container:hover img {
+    transform: scale(1.05);
+}

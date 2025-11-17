@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bs-primary: #007bff;
+    --bs-secondary-text: #6c757d;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+}
+
+/* --- Transição de Conteúdo --- */
+.main-content {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+body.loaded .main-content {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* --- Navbar (Padrão) --- */
+.navbar {
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* --- Card do Formulário --- */
+.form-card-add {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* --- Estilização dos Inputs para Interatividade --- */
+.custom-input {
+    border-radius: 0.5rem;
+    padding: 0.8rem 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    border: 1px solid #ced4da;
+    color: #333; /* Cor do texto */
+}
+
+/* Efeito de foco profissional */
+.custom-input:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.15);
+    background-color: #ffffff; /* Garante que o fundo não mude */
+}
+
+/* Estilo para os títulos das colunas (H5) */
+.h5 {
+    color: var(--bs-primary);
+}
+
+/* Linha de separação entre as colunas em desktop */
+@media (min-width: 768px) {
+    .border-end {
+        border-color: #e9ecef !important; /* Cor clara para a borda divisória */
+    }
+}
+
+.main-content {
+    padding:50px;
+}
